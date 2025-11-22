@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="home.css">
+</head>
+<body>
+     <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">Pinspire</div>
+        <div class="search-container">
+            <input type="text" class="search-bar" id="searchInput" placeholder="Search posts by title...">
+        </div>
+        <div class="nav-actions">
+            <button class="btn btn-primary" id="createPostBtn">Create Post</button>
+            <button class="btn btn-secondary" id="logoutBtn"><a href="./index.html">Logout</a></button>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container">
+        <!-- Create Post Form (Initially Hidden) -->
+        <div class="create-post" id="createPostForm">
+            <div class="form-group">
+                <label for="postTitle">Title</label>
+                <input type="text" class="form-control" id="postTitle" placeholder="Enter post title">
+            </div>
+            <div class="form-group">
+                <label for="postDescription">Description</label>
+                <textarea class="form-control" id="postDescription" placeholder="Enter post description"></textarea>
+            </div>
+            <div class="form-group">
+                <label for="postImage">Image URL</label>
+                <input type="text" class="form-control" id="postImage" placeholder="Enter image URL">
+            </div>
+            <div class="form-actions">
+                <button class="btn btn-secondary" id="cancelPostBtn">Cancel</button>
+                <button class="btn btn-primary" id="savePostBtn">Save Post</button>
+            </div>
+        </div>
+
+        <!-- Feed -->
+        <div class="feed" id="postsContainer">
+            <!-- Posts will be dynamically added here -->
+        </div>
+    </div>
+
+    <!-- Edit Post Modal -->
+    <div class="modal" id="editModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 class="modal-title">Edit Post</h3>
+                <button class="close-btn" id="closeEditModal">&times;</button>
+            </div>
+            <div class="form-group">
+                <label for="editPostTitle">Title</label>
+                <input type="text" class="form-control" id="editPostTitle">
+            </div>
+            <div class="form-group">
+                <label for="editPostDescription">Description</label>
+                <textarea class="form-control" id="editPostDescription"></textarea>
+            </div>
+            <div class="form-group">
+                <label for="editPostImage">Image URL</label>
+                <input type="text" class="form-control" id="editPostImage">
+            </div>
+            <div class="form-actions">
+                <button class="btn btn-secondary" id="cancelEditBtn">Cancel</button>
+                <button class="btn btn-primary" id="saveEditBtn">Save Changes</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+    <script src="index.js"></script>
+</body>
+</html>
