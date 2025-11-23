@@ -82,10 +82,10 @@
             loadPostsFromStorage();
             
             // If no posts in storage, load sample posts
-            if (posts.length === 0) {
-                posts = [...samplePosts];
-                savePostsToStorage();
-            }
+            // if (posts.length === 0) {
+            //     posts = [...samplePosts];
+            //     savePostsToStorage();
+            // }
             
             renderPosts();
             setupEventListeners();
